@@ -29,16 +29,16 @@
   <h2>$39, once. Three computers. Mac and Windows.</h2>
   <p>Try it for 14 days first with nothing switched off.</p>
   <div class="buy">
-    <a class="button" data-buy href="https://wingless-enterprises.lemonsqueezy.com/checkout/buy/a95eadf1-95b6-473c-a8c3-6c61bf2e59cf">Buy Stow</a>
-    <p class="fine" data-buy-other>Or buy for <a data-platform="mac" href="https://wingless-enterprises.lemonsqueezy.com/checkout/buy/a95eadf1-95b6-473c-a8c3-6c61bf2e59cf?checkout%5Bcustom%5D%5Bplatform%5D=mac">Mac</a>
-      or <a data-platform="windows" href="https://wingless-enterprises.lemonsqueezy.com/checkout/buy/a95eadf1-95b6-473c-a8c3-6c61bf2e59cf?checkout%5Bcustom%5D%5Bplatform%5D=windows">Windows</a></p>
+    <a class="button" data-buy href="https://www.creem.io/payment/prod_38PlHeiOG4JBIncwqbbHci">Buy Stow</a>
+    <p class="fine" data-buy-other>Or buy for <a data-platform="mac" href="https://www.creem.io/payment/prod_38PlHeiOG4JBIncwqbbHci?metadata%5Bplatform%5D=mac">Mac</a>
+      or <a data-platform="windows" href="https://www.creem.io/payment/prod_38PlHeiOG4JBIncwqbbHci?metadata%5Bplatform%5D=windows">Windows</a></p>
   </div>
 </section>
 
 <ul>
   <li>One licence works on up to 3 of your computers, in any mix of Mac and Windows.</li>
   <li>Every 1.x update included. A future 2.0 would be a paid upgrade.</li>
-  <li>Secure checkout by Lemon Squeezy. Your licence key arrives by email right after.</li>
+  <li>Secure checkout by Creem. Your licence key is shown right after you pay, and arrives by email too.</li>
   <li>To activate: open Stow, choose <strong>Licence</strong>, paste your key and click
     <strong>Use this key</strong>.</li>
   <li>Moving to a new computer: on the old one, open <strong>Licence</strong> and choose
@@ -46,7 +46,7 @@
   <li><strong>Refunds:</strong> 30 days, no questions asked. <a href="../refund/">Refund policy</a>. Email
     <a href="mailto:support@winglessenterprises.com">support@winglessenterprises.com</a> with your
     order number.</li>
-  <li>Taxes: Lemon Squeezy adds VAT or sales tax where required.</li>
+  <li>Taxes: Creem adds VAT or sales tax where required.</li>
 </ul>
 </main>
 
@@ -65,9 +65,9 @@
 </footer>
 <script>
   // One Buy button (SPL-125). It buys for the platform this browser is on, and the line under it
-  // buys for the other. Lemon Squeezy records the platform and where the visitor came from.
+  // buys for the other. Creem records the platform and where the visitor came from.
   (() => {
-    const CHECKOUT = "https://wingless-enterprises.lemonsqueezy.com/checkout/buy/a95eadf1-95b6-473c-a8c3-6c61bf2e59cf";
+    const CHECKOUT = "https://www.creem.io/payment/prod_38PlHeiOG4JBIncwqbbHci";
     const NAMES = { mac: "Mac", windows: "Windows" };
     const ua = navigator.userAgent;
     // An iPad asks for the desktop site as a Mac, so a touch screen rules a Mac out.
@@ -83,8 +83,8 @@
 
     const checkout = (platform) => {
       const q = new URLSearchParams();
-      if (platform) q.set("checkout[custom][platform]", platform);
-      if (source) q.set("checkout[custom][source]", source);
+      if (platform) q.set("metadata[platform]", platform);
+      if (source) q.set("metadata[source]", source);
       return q.size ? `${CHECKOUT}?${q}` : CHECKOUT;
     };
 
